@@ -1,57 +1,18 @@
-# Hi 👋, I'm Ameer Unnisa
+# 💫 About Me:
+Hi! I'm Ameer Unnisa, <br>a Final Year Computer Science Engineering student with a strong interest in software development and problem-solving. I enjoy building real-world web applications, learning new technologies, and improving my Data Structures and Algorithms skills. I'm currently preparing for software engineering roles while working on projects that help me grow as a developer.<br>
 
-🎓 Final Year B.Tech CSE Student
 
-💻 Passionate about Web Development, Problem Solving, and Building Real-World Projects.
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/ameer-unnisa-475690289/) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/https://in.pinterest.com/ameerunnisa019/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ameerunnisa019@gmail.com) 
 
-## 🚀 Currently Learning
+# 💻 Tech Stack:
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=ameer-2005&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=ameer-2005&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=ameer-2005&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-* Data Structures & Algorithms (Java)
-* JavaScript
-* MongoDB
-* Full Stack Development
+---
+[![](https://komarev.com/ghpvc/?username=ameer-2005&icon=6&color=0)](https://visitcount.itsvg.in)
 
-## 🛠️ Tech Stack
-
-* Java
-* JavaScript
-* HTML
-* CSS
-* Python
-* PHP
-* MySQL
-* MongoDB
-* Git
-* GitHub
-
-## 📂 Projects
-
-### 🎮 UNO Multiplayer Game
-
-Real-time multiplayer UNO game built using Node.js and Socket.IO.
-
-### 🍔 Food Ordering Website
-
-Online food ordering system with menu management and database integration.
-
-### 📊 Student Performance Predictor
-
-Machine Learning project that predicts student performance using historical data.
-
-### 🏠 House Price Prediction
-
-Machine Learning model for estimating house prices based on multiple features.
-
-## 📈 Current Goals
-
-* Strengthen DSA for placements
-* Contribute to Open Source
-* Build Full Stack Projects
-* Prepare for Product & Service Based Companies
-
-## 📫 Connect With Me
-
-* LinkedIn: [www.linkedin.com/in/ameer-unnisa-475690289](http://www.linkedin.com/in/ameer-unnisa-475690289)
-* GitHub: github.com/ameer-2005
-
-⭐ I enjoy learning by building projects and solving problems every day.
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
